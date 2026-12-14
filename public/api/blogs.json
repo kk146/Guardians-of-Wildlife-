@@ -1,0 +1,80 @@
+[
+  {
+    "id": "blog-01",
+    "title": "How India Doubled Its Wild Tiger Population Ahead of Global Targets",
+    "category": "Conservation Success",
+    "author": "Dr. Meera Subramanian",
+    "authorRole": "Senior Wildlife Biologist, WII",
+    "publishedDate": "2026-10-18",
+    "readTime": "6 min read",
+    "image": "https://images.unsplash.com/photo-1561731216-c3a4d99437d5?auto=format&fit=crop&w=900&q=80",
+    "externalUrl": "https://ntca.gov.in/",
+    "excerpt": "A deep dive into how science-based camera trapping, community participation, and strict corridor protection helped India become home to over 75% of the world's tigers.",
+    "content": "Over the past two decades, India's tiger conservation journey has transformed from an urgent crisis into a globally celebrated blueprint. Through the All India Tiger Estimation, forest rangers walk hundreds of thousands of kilometers deploying automated camera traps and M-STrIPES digital telemetry. Equally crucial has been the partnership with forest-fringe communities who now serve as eco-guides, anti-poaching watchers, and conservation ambassadors."
+  },
+  {
+    "id": "blog-02",
+    "title": "Climate Change and Wildlife: Protecting Himalayan Snow Leopards",
+    "category": "Climate & Sustainability",
+    "author": "Rohan Thapa",
+    "authorRole": "Alpine Ecology Researcher",
+    "publishedDate": "2026-10-04",
+    "readTime": "5 min read",
+    "image": "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=900&q=80",
+    "externalUrl": "https://moef.gov.in/",
+    "excerpt": "Warming alpine temperatures are shifting tree lines upward, shrinking snow leopard habitats. Here is how community-led programs are building climate resilience.",
+    "content": "The Himalayas are warming faster than the global average. As treelines creep higher, snow leopards lose their specialized alpine rocky terrain and face new competition from common leopards moving upslope. India's first nationwide Snow Leopard Population Assessment estimated 718 individuals across Ladakh, Himachal Pradesh, Uttarakhand, Sikkim, and Arunachal Pradesh—paving the way for predator-proof corrals and village livestock insurance schemes."
+  },
+  {
+    "id": "blog-03",
+    "title": "Project Cheetah Update: Restoring India's Forgotten Grasslands",
+    "category": "Species Reintroduction",
+    "author": "Dr. Vikramaditya Rao",
+    "authorRole": "Grassland Restoration Advisor",
+    "publishedDate": "2026-09-21",
+    "readTime": "7 min read",
+    "image": "https://images.unsplash.com/photo-1456926631375-92c8ce872def?auto=format&fit=crop&w=900&q=80",
+    "externalUrl": "https://wii.gov.in/",
+    "excerpt": "Beyond bringing back the fastest land mammal, Project Cheetah has put a spotlight on open savannah ecosystems vital for blackbucks, wolves, and bustards.",
+    "content": "For decades, India's open natural ecosystems—grasslands and scrub savannahs—were misclassified as wastelands. With the arrival of cheetahs from Namibia and South Africa into Kuno National Park and the birth of Indian-born cubs, policymakers and local communities are actively restoring native grasses, removing invasive shrubs, and protecting an entire web of grassland wildlife."
+  },
+  {
+    "id": "blog-04",
+    "title": "What to Do If You Spot an Injured or Ill-Treated Wild Animal",
+    "category": "Citizen Action",
+    "author": "Ananya Deshmukh",
+    "authorRole": "Wildlife Rescue Coordinator",
+    "publishedDate": "2026-09-09",
+    "readTime": "4 min read",
+    "image": "https://images.unsplash.com/photo-1474511320723-9a56873867b5?auto=format&fit=crop&w=900&q=80",
+    "externalUrl": "https://wccb.gov.in/",
+    "excerpt": "A practical step-by-step guide for citizens on keeping both yourself and distressed wildlife safe while alerting the 24/7 government rescue helpline.",
+    "content": "Encountering an injured bird, trapped mammal, or witnessing illegal captivity can be overwhelming. Never attempt to handle or feed a distressed wild animal directly. Keep crowds away to reduce stress, note exact GPS landmarks, take a discreet photo if safe, and immediately report anonymously via the Guardians of Wildlife portal or toll-free helpline 1800-11-9453."
+  },
+  {
+    "id": "blog-05",
+    "title": "Gahirmatha's Arribada: Safeguarding Half a Million Sea Turtle Hatchlings",
+    "category": "Marine Conservation",
+    "author": "Capt. Siddharth Nair",
+    "authorRole": "Coastal Conservation Liaison",
+    "publishedDate": "2026-08-26",
+    "readTime": "5 min read",
+    "image": "https://images.unsplash.com/photo-1437622368342-7a3d73a34c8f?auto=format&fit=crop&w=900&q=80",
+    "externalUrl": "https://www.wwfindia.org/",
+    "excerpt": "How fisherfolk, coastal volunteers, and marine rangers collaborate each winter to guide Olive Ridley hatchlings safely into the Bay of Bengal.",
+    "content": "Under moonlit skies on Odisha's Rushikulya and Gahirmatha beaches, thousands of female Olive Ridley turtles emerge simultaneously to lay eggs. Forty-five days later, volunteers patrol beaches to shield emerging hatchlings from predators and disorienting shoreline lights, while trawlers operate with Turtle Excluder Devices to prevent accidental drowning."
+  },
+  {
+    "id": "blog-06",
+    "title": "Lessons from Extinction: Remembering the Pink-Headed Duck",
+    "category": "Policy & Awareness",
+    "author": "Prof. Kavita Menon",
+    "authorRole": "Biodiversity Policy Chair",
+    "publishedDate": "2026-08-12",
+    "readTime": "6 min read",
+    "image": "https://images.unsplash.com/photo-1452570053594-1b985d6ea890?auto=format&fit=crop&w=900&q=80",
+    "externalUrl": "https://indianwetlands.in/",
+    "excerpt": "Why documenting extinct species matters—and how Ramsar wetland designations are preventing future losses across India's marshes and lakes.",
+    "content": "The Pink-Headed Duck vanished from India's marshlands in the mid-20th century before modern conservation laws existed. Today, India has expanded its network to over 85 Ramsar Wetlands of International Importance, ensuring that migratory waterfowl, freshwater dolphins, and marsh ecosystems receive legal protection before it is too late."
+  }
+]

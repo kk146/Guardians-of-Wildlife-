@@ -1,0 +1,170 @@
+[
+  {
+    "id": "prog-cruelty-report",
+    "title": "Anonymous Wildlife Cruelty & Rescue Helpline",
+    "category": "Animal Welfare & Rescue",
+    "status": "Active — 24/7 National",
+    "launchYear": 2021,
+    "budgetCrores": 145,
+    "animalsProtected": 18400,
+    "statesCovered": 28,
+    "helpline": "1800-11-9453",
+    "leadAgency": "Wildlife Crime Control Bureau (WCCB) & State Forest Departments",
+    "image": "https://images.unsplash.com/photo-1535083783855-76ae62b2914e?auto=format&fit=crop&w=900&q=80",
+    "shortDescription": "Report ill-treated, injured, trafficked, or trapped wild animals anonymously so rapid-response rescue units can intervene immediately.",
+    "fullDescription": "If any citizen witnesses an animal being ill-treated, illegally held, injured in a road accident, or threatened by poaching, this government program enables instant anonymous reporting through the portal or toll-free helpline. Geo-tagged alerts route directly to the nearest Forest Range Rapid Response Team within 15 minutes.",
+    "objectives": [
+      "Provide a 100% anonymous, retaliation-free reporting channel for citizens",
+      "Deploy trained veterinary and forest rescue teams within 60 minutes in high-priority zones",
+      "Track rehabilitation and safe release back into natural habitats",
+      "Curb illegal wildlife trade through crowd-sourced intelligence"
+    ],
+    "impactMetrics": [
+      { "year": "2021", "rescued": 2400 },
+      { "year": "2022", "rescued": 3850 },
+      { "year": "2023", "rescued": 5100 },
+      { "year": "2024", "rescued": 7050 }
+    ],
+    "howToParticipate": "Use the Contact Us Emergency Report category or call 1800-11-9453 with location landmarks and optional photos."
+  },
+  {
+    "id": "prog-project-tiger",
+    "title": "Project Tiger & National Tiger Conservation Mission",
+    "category": "Species Recovery",
+    "status": "Active — Flagship",
+    "launchYear": 1973,
+    "budgetCrores": 320,
+    "animalsProtected": 3682,
+    "statesCovered": 18,
+    "helpline": "1800-11-8443",
+    "leadAgency": "National Tiger Conservation Authority (NTCA)",
+    "image": "https://images.unsplash.com/photo-1508817628294-5a453fa0b8fb?auto=format&fit=crop&w=900&q=80",
+    "shortDescription": "India's flagship apex predator conservation program managing 55 Tiger Reserves with M-STrIPES digital patrol monitoring.",
+    "fullDescription": "Launched in 1973, Project Tiger safeguards over 75% of the world's wild Bengal Tiger population across 55 notified Tiger Reserves. Using camera traps, AI-assisted stripe recognition, and community eco-development committees, the mission secures core habitats and wildlife corridors.",
+    "objectives": [
+      "Maintain viable tiger populations and intact forest ecosystems",
+      "Strengthen anti-poaching surveillance via M-STrIPES GPS patrols",
+      "Support voluntary village relocation and eco-tourism livelihoods",
+      "Restore critical inter-reserve wildlife corridors"
+    ],
+    "impactMetrics": [
+      { "year": "2010", "rescued": 1706 },
+      { "year": "2014", "rescued": 2226 },
+      { "year": "2018", "rescued": 2967 },
+      { "year": "2024", "rescued": 3682 }
+    ],
+    "howToParticipate": "Join as a citizen eco-volunteer, participate in buffer-zone awareness drives, or adopt a reserve conservation kit."
+  },
+  {
+    "id": "prog-project-cheetah",
+    "title": "Project Cheetah — Grassland Ecosystem Reintroduction",
+    "category": "Species Reintroduction",
+    "status": "Active — Phase II",
+    "launchYear": 2022,
+    "budgetCrores": 98,
+    "animalsProtected": 27,
+    "statesCovered": 3,
+    "helpline": "1800-11-2433",
+    "leadAgency": "NTCA & Wildlife Institute of India (WII)",
+    "image": "https://images.unsplash.com/photo-1456926631375-92c8ce872def?auto=format&fit=crop&w=900&q=80",
+    "shortDescription": "The world's first intercontinental large carnivore translocation restoring cheetahs and degraded savannah grasslands in central India.",
+    "fullDescription": "Initiated in September 2022 with cheetahs translocated from Namibia and South Africa to Kuno National Park, Project Cheetah aims to establish a self-sustaining metapopulation while revitalizing India's historically neglected open grassland habitats and their native prey species.",
+    "objectives": [
+      "Establish a viable free-ranging cheetah metapopulation across MP and Rajasthan",
+      "Restore open grassland biodiversity including blackbuck, chinkara, and grassland birds",
+      "Train local 'Cheetah Mitras' from surrounding villages for peaceful coexistence",
+      "Monitor health, genetics, and movement via satellite telemetry"
+    ],
+    "impactMetrics": [
+      { "year": "2022", "rescued": 8 },
+      { "year": "2023", "rescued": 20 },
+      { "year": "2024", "rescued": 24 },
+      { "year": "2025", "rescued": 27 }
+    ],
+    "howToParticipate": "Volunteer for grassland awareness programs or apply to become a community Cheetah Mitra educator."
+  },
+  {
+    "id": "prog-project-elephant",
+    "title": "Project Elephant & Safe Corridor Initiative",
+    "category": "Habitat & Corridors",
+    "status": "Active — National",
+    "launchYear": 1992,
+    "budgetCrores": 210,
+    "animalsProtected": 29964,
+    "statesCovered": 16,
+    "helpline": "1800-11-3537",
+    "leadAgency": "Ministry of Environment, Forest and Climate Change (MoEFCC)",
+    "image": "https://images.unsplash.com/photo-1557050543-4d5f4e07ef46?auto=format&fit=crop&w=900&q=80",
+    "shortDescription": "Securing 150 elephant corridors, installing AI railway early-warning sensors, and mitigating human-elephant conflict.",
+    "fullDescription": "Project Elephant protects wild Asian elephants across 33 Elephant Reserves by constructing elevated wildlife underpasses, deploying Gajraj AI acoustic sensors along railway tracks, and providing rapid crop-loss compensation to farming communities.",
+    "objectives": [
+      "Prevent elephant mortality on railway tracks using AI intrusion detection",
+      "Legally secure and restore 150 identified migratory corridors",
+      "Provide solar bio-fencing and rapid compensation for rural farmers",
+      "Ensure humane veterinary care and registration for captive elephants"
+    ],
+    "impactMetrics": [
+      { "year": "2021", "rescued": 112 },
+      { "year": "2022", "rescued": 124 },
+      { "year": "2023", "rescued": 138 },
+      { "year": "2024", "rescued": 150 }
+    ],
+    "howToParticipate": "Support corridor afforestation drives or volunteer for rural human-elephant coexistence workshops."
+  },
+  {
+    "id": "prog-marine-wetland",
+    "title": "Coastal & Marine Turtle Protection Mission",
+    "category": "Marine & Wetlands",
+    "status": "Active — Seasonal & Year-round",
+    "launchYear": 2018,
+    "budgetCrores": 130,
+    "animalsProtected": 650000,
+    "statesCovered": 9,
+    "helpline": "1800-11-6274",
+    "leadAgency": "Coastal Forest Divisions & Indian Coast Guard",
+    "image": "https://images.unsplash.com/photo-1437622368342-7a3d73a34c8f?auto=format&fit=crop&w=900&q=80",
+    "shortDescription": "Safeguarding Olive Ridley mass nesting beaches, mandating Turtle Excluder Devices (TEDs), and cleaning coastal plastics.",
+    "fullDescription": "Every winter, hundreds of thousands of Olive Ridley sea turtles arrive along India's eastern and western coasts. This program enforces seasonal no-fishing zones, equips trawlers with Turtle Excluder Devices, and mobilizes coastal volunteers for hatchling protection.",
+    "objectives": [
+      "Protect Gahirmatha, Rushikulya, and coastal hatcheries during Arribada season",
+      "Enforce Turtle Excluder Devices (TEDs) on mechanized trawlers",
+      "Eliminate beachfront light pollution and marine debris",
+      "Restore coastal mangrove belts as climate-resilient buffers"
+    ],
+    "impactMetrics": [
+      { "year": "2021", "rescued": 380000 },
+      { "year": "2022", "rescued": 510000 },
+      { "year": "2023", "rescued": 615000 },
+      { "year": "2024", "rescued": 650000 }
+    ],
+    "howToParticipate": "Sign up for winter beach patrol and hatchling release drives in Odisha, Maharashtra, Tamil Nadu, and Goa."
+  },
+  {
+    "id": "prog-climate-afforestation",
+    "title": "Green Corridor & Climate Resilience Program",
+    "category": "Climate & Sustainability",
+    "status": "Active — National",
+    "launchYear": 2020,
+    "budgetCrores": 275,
+    "animalsProtected": 12400,
+    "statesCovered": 24,
+    "helpline": "1800-11-4733",
+    "leadAgency": "National Afforestation and Eco-Development Board",
+    "image": "https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=900&q=80",
+    "shortDescription": "Planting native climate-resilient tree species to reconnect fragmented habitats and create cool thermal refuges for wildlife.",
+    "fullDescription": "Rising temperatures and erratic monsoons threaten wildlife water sources and migratory patterns. This initiative builds solar-powered forest waterholes, removes invasive Lantana weeds, and plants over 50 million native saplings across degraded buffer zones.",
+    "objectives": [
+      "Plant 50M+ native species to restore carbon-sequestering wildlife corridors",
+      "Construct solar-powered waterholes for drought-prone sanctuaries",
+      "Eradicate invasive weeds choking native herbivore forage",
+      "Track forest canopy recovery via ISRO satellite remote sensing"
+    ],
+    "impactMetrics": [
+      { "year": "2021", "rescued": 3200 },
+      { "year": "2022", "rescued": 5800 },
+      { "year": "2023", "rescued": 8900 },
+      { "year": "2024", "rescued": 12400 }
+    ],
+    "howToParticipate": "Join weekend native plantation drives or pledge to adopt a forest sapling parcel."
+  }
+]
